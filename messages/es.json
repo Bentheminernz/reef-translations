@@ -413,6 +413,7 @@
 	"common_unavailable": "No disponible",
 	"faq_discord_scopes_p2": "Esto significa que la única forma de crear actividades es a través de su Kit de desarrollo de software (SDK) Social. Este SDK está diseñado para permitir la integración de Discord en los juegos; por esa razón requiere tantos ámbitos.",
 	"home_load_media_failed": "Error al cargar las capturas y videos.",
+	"home_translation_notice": "Originalmente Reef solo estaba disponible en inglés (el único idioma que sé), así que algunas traducciones podrían ser erróneas. Si encuentras cualquier problema, puedes reportarlo a continuación: {#report}GitHub{/report} o {#discord}avisarme a través de Discord{/discord}.",
 	"notifications_category_update": "Actualización",
 	"settings_discord_splatnet_subheading": "Utiliza SplatNet 3 para consultar el estado de las partidas mientras juegas a Splatoon 3.",
 	"settings_discord_playtime_heading": "Mostrar tiempo jugado",
