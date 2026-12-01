@@ -86,7 +86,7 @@
 	"settings_passkey_added_synced": "Added {date} · Synced",
 	"settings_passkey_added_device_only": "Added {date} · This device only",
 	"settings_passkey_badge_this_device": "This device",
-	"settings_passkey_type_multi_device": "Syncyed Passkey",
+	"settings_passkey_type_multi_device": "Synced Passkey",
 	"settings_passkey_type_device": "Device Passkey",
 	"settings_passkey_add_success": "Passkey Registered.",
 
@@ -415,6 +415,7 @@
 	"unlink_discord_relink": "You can link an account again at any time.",
 	"unlink_discord_unlinking": "Unlinking…",
 	"unlink_discord_button": "Unlink Discord account",
+	"home_translation_notice": "Reef started out English only, (and I only know English), so some translations may be off. Found an issue? {#report}Report here{/report} or {#discord}let me know on Discord{/discord}.",
 
 	"nav_notifications": "Open the Notifications Panel",
 	"nav_settings_for": "Open settings for {name}",
