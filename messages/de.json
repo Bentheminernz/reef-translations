@@ -13,7 +13,7 @@
 	"common_error_switch_not_linked": "Dieser Account ist nicht mit einer Nintendo Switch Konsole verknüpft.",
 	"add_friend_discord_username_placeholder": "Wumpus",
 	"add_friend_tab_discord": "Discord Benutzername",
-	"add_friend_help_code": "Gib einen Freundescode ein oder füge einen Nintendo Freundeslink ein. Die Codes sehen so aus 0000-0000-0000.",
+	"add_friend_help_code": "Gib einen Freundescode ein oder füge einen Nintendo Freundeslink ein. Die Codes sehen so aus: SW-0000-0000-0000.",
 	"common_error_auth_required": "Deine Sitzung ist abgelaufen. Bitte melde dich nochmal an.",
 	"add_friend_friend_code_label": "Freundescode",
 	"common_platform_twitter": "Twitter",
