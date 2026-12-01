@@ -37,7 +37,7 @@
 	"settings_discord_rpc_subheading": "Définissez votre statut d'activité Discord sur le jeu auquel vous jouez actuellement sur votre console. \"Toute l'activité\" vous permet de montrer quand votre console est en ligne sans être en jeu.",
 	"settings_discord_presence_offline_heading": "Hors ligne",
 	"settings_discord_presence_offline_badge": "Hors ligne",
-	"home_translation_notice": "Reef a débuté uniquement en Anglais, ( et je parle uniquement Anglais), donc quelques traductions sont peut-être incorrectes. Vous avez trouvé un problème ? {#report}Rapportez ici{/report}out {#discord}faites-moi savoir sur Discord{/discord}.",
+	"home_translation_notice": "Reef a débuté uniquement en Anglais, ( et je parle uniquement Anglais), donc quelques traductions sont peut-être incorrectes. Vous avez trouvé un problème ? {#report}Rapportez ici{/report}ou {#discord}faites-moi savoir sur Discord{/discord}.",
 	"coral_endpoint_v5_chat_list": "Lire les discussions",
 	"settings_discord_rpc_favorites_warning": "Votre historique de jeu est restreint à vos {#strong}Meilleurs Amis uniquement{/strong}. Assurez-vous que {botName} est marqué comme meilleur ami afin d'afficher votre activité sur Discord.",
 	"login_account_created": "Votre compte est crée automatiquement lors de votre première connexion. En se connectant vous acceptez notre",
