@@ -86,7 +86,7 @@
 	"settings_passkey_added_synced": "Added {date} · Synced",
 	"settings_passkey_added_device_only": "Added {date} · This device only",
 	"settings_passkey_badge_this_device": "This device",
-	"settings_passkey_type_multi_device": "Syncyed Passkey",
+	"settings_passkey_type_multi_device": "Synced Passkey",
 	"settings_passkey_type_device": "Device Passkey",
 	"settings_passkey_add_success": "Passkey Registered.",
 
@@ -427,6 +427,7 @@
 	"home_load_friends_failed": "Failed to load friends.",
 	"home_load_game_services_failed": "Failed to load game services.",
 	"home_load_media_failed": "Failed to load media.",
+	"home_translation_notice": "Reef started out English only, (and I only know English), so some translations may be off. Found an issue? {#report}Report here{/report} or {#discord}let me know on Discord{/discord}.",
 	"home_load_notifications_failed": "Failed to load notifications.",
 	"error_go_back": "Go Back",
 	"error_go_home": "Go Home",
