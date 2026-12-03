@@ -179,7 +179,7 @@
 	"faq_discord_scopes_title": "Pourquoi Discord me demande un nombre inquiétant d'autorisations ?",
 	"settings_admin_signup_description": "Permettre aux nouveaux utilisateurs de créer un compte.",
 	"delete_account_step_4": "Collez le lien ci-dessous et confirmez la suppression.",
-	"delete_account_warning": "Votre compte Reef, la connexion a Discord, le partage de présence, et les données associées à votre compte seront supprimés définitivement. Cette opération ne peut être annulée.\n\nVotre compte Nintendo ne **sera pas** supprimé.",
+	"delete_account_warning": "Votre compte Reef, la connexion a Discord, le partage de présence, et les données associées à votre compte seront supprimés définitivement. Cette opération ne peut être annulée.\n\nVotre compte Nintendo **ne sera pas** supprimé.",
 	"friend_modal_play_activity": "Activité de jeu",
 	"login_service_provided": "Ce service est fourni par nxapi et nxapi-znca-api. Pour plus d'informations concernant ces services, cliquez",
 	"meta_default_description": "Partagez votre activité Nintendo Switch sur Discord avec Reef.",
@@ -194,7 +194,7 @@
 	"login_account_created": "Votre compte est créé automatiquement lors de la première connexion. En vous inscrivant, vous acceptez nos",
 	"login_nintendo_guide_p4": "Collez le lien ci-dessous et continuez.",
 	"meta_friends_title": "Amis · Reef",
-	"faq_tokens_title": "Comment sont stockés mes jetons d'authentification Nintendo ? Vous y avez accès ?",
+	"faq_tokens_title": "Comment sont stockés mes jetons d'authentification Nintendo ? Avez-vous accès ?",
 	"login_nintendo_guide_p2": "Sélectionnez le compte Nintendo à utiliser.",
 	"login_system_bots_full": "Aucun utilisateur système n'est disponible pour une connexion à Discord.",
 	"common_error_gws_unavailable_for_na": "Ce service de jeu n'est pas disponible pour votre compte Nintendo.",
@@ -329,10 +329,11 @@
 	"common_error_discord_already_linked": "Ce compte Reef est déjà lié à un compte Discord. Dissociez-le, puis réessayez.",
 	"game_services_close_label": "Fermer le service de jeu",
 	"settings_account_play_log_total": "{length} jeux",
-	"faq_discord_scopes_p2": "Afficher des activités doit se faire via le kit de développement Social SDK. Ce kit est conçu pour l'implémentation au sein des jeux, et requiert donc beaucoup d'autorisations.",
+	"faq_discord_scopes_p2": "Par conséquent, l’affichage des activités doit se faire via le kit de développement Social SDK. Ce kit est conçu pour l'implémentation au sein des jeux, et requiert donc beaucoup d'autorisations.",
 	"settings_account_bot_description": "L'utilisateur système qui détecte votre activité.",
 	"coral_endpoint_v5_push_notification_settings_list": "Accéder aux paramètres de notification",
 	"coral_endpoint_v4_user_play_log_show": "Accéder à l'activité de jeu",
 	"friend_modal_favourite_add": "Ajouter {name} aux favoris",
-	"settings_discord_presence_online_heading": "En ligne"
+	"settings_discord_presence_online_heading": "En ligne",
+	"settings_page_made_by": "Crée avec 💛 par Ben"
 }
