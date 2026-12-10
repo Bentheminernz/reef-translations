@@ -3,7 +3,7 @@
 	"login_passkey_title": "Passkey",
 	"login_passkey_subtitle": "Sign in with biometrics",
 	"login_passkey_submit": "Sign in with a passkey",
-	"login_passkey_submit_loading": "Signing in...",
+	"login_passkey_submit_loading": "Signing in…",
 
 	"login_method_divider": "or sign in with Nintendo",
 
@@ -69,7 +69,7 @@
 	"settings_passkey_title": "Passkeys",
 	"settings_passkey_subtitle": "Use your device's screen lock, fingerprint, or face recognition to sign in without Nintendo authorisation.",
 	"settings_passkey_button_add": "Add Passkey",
-	"settings_passkey_button_add_loading": "Adding Passkey...",
+	"settings_passkey_button_add_loading": "Adding Passkey…",
 	"settings_passkey_registered_subheading": "Registered Passkeys",
 	"settings_passkey_registered_count": [
 		{
@@ -145,7 +145,7 @@
 	"settings_discord_unlinked_subheading": "Connect a Discord account to enable Discord features.",
 	"settings_discord_unlinked_subheading_full": "All of our system users are full right now, so Discord linking is unavailable. Please try again later.",
 	"settings_discord_button_link": "Link Discord account",
-	"settings_discord_button_link_loading": "Redirecting...",
+	"settings_discord_button_link_loading": "Redirecting…",
 
 	"settings_privacy_title": "Privacy",
 	"settings_privacy_subtitle": "Control who can see your Switch activity, who can send you friend requests, and whether other Reef users can find you by your Discord username.",
@@ -259,12 +259,12 @@
 	"common_error_friend_not_found": "We couldn't find that player on Nintendo. Check the friend code or Discord username and try again.",
 	"common_error_discord_generic": "Discord didn't respond. Please try again.",
 	"common_error_discord_disabled": "Discord enrolment is currently disabled. Please try again later.",
-	"common_error_discord_max_links": "The maximum amoumt of Discord enrolments has been met. Please try again later.",
+	"common_error_discord_max_links": "The maximum amount of Discord enrolments has been met. Please try again later.",
 	"common_error_discord_no_capacity": "All of Reef's system users are full right now, so Discord linking is unavailable. Please try again later.",
 	"common_error_discord_not_linked": "No Discord account is linked to this Reef account.",
 	"common_error_discord_already_linked": "This Reef account is already linked to a Discord account. Unlink it first, then try again.",
 	"common_error_discord_linked_elsewhere": "That Discord account is already linked to another Reef account.",
-	"common_error_sign_up_disabled": "Sign ups are currently closed. Exisiting accounts can still sign in",
+	"common_error_sign_up_disabled": "Sign ups are currently closed. Existing accounts can still sign in",
 	"common_error_switch_not_linked": "This account isn't linked to a Nintendo Switch console.",
 	"common_error_passkey_challenge_expired": "That passkey attempt timed out. Please try again.",
 	"common_error_passkey_not_recognised": "That passkey isn't recognised by Reef. Try another passkey.",
@@ -355,12 +355,12 @@
 	"media_item_unknown_type": "Unknown media type",
 	"media_modal_album_item": "Album item",
 	"media_modal_album_video": "Album video",
-	"media_modal_invalid_type": "Whoops! Not sure how this happened... This item isn't a video or an image?",
+	"media_modal_invalid_type": "Whoops! Not sure how this happened… This item isn't a video or an image?",
 	"media_modal_hashtags": "Hashtags",
 	"media_modal_captured_at": "Captured At",
 	"media_modal_uploaded_at": "Uploaded At",
 	"media_modal_confirm_delete": "Confirm delete",
-	"media_modal_deleting": "Deleting...",
+	"media_modal_deleting": "Deleting…",
 	"media_load_failed": "Failed to load media.",
 
 	"notifications_title": "Notifications",
