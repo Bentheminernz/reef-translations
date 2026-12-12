@@ -1,5 +1,12 @@
 {
 	"$schema": "https://inlang.com/schema/inlang-message-format",
+	"meta_homepage_title": "Reef · RPC Nintendo Switch pour Discord",
+	"homepage_heading": "Affichez vos jeux Switch sur Discord",
+	"homepage_intro": "Reef affiche automatiquement votre activité Nintendo Switch sur Discord. Pas besoin d’ordinateur.",
+	"homepage_signin": "Se connecter à Reef",
+	"homepage_mkw_rpc_alt": "Carte d’activité Discord indiquant 41 h 38 min de jeu sur Mario Kart World pour Nintendo Switch 2.",
+	"homepage_splat_rpc_alt": "Carte d’activité Discord affichant une partie de Guerre de territoire dans Splatoon 3 sur Nintendo Switch.",
+	"homepage_preview": "Reef affiche l’activité de jeu de vos amis, les services de jeu et l’album de Splatoon 3.",
 	"settings_passkey_subtitle": "Permet de se connecter avec la méthode d’authentification de votre appareil, biométrique ou autre, sans lien d’autorisation Nintendo.",
 	"login_nintendo_redirect_label": "Lien d'autorisation",
 	"game_services_invalid_session": "Le service de jeu a renvoyé une session invalide.",
