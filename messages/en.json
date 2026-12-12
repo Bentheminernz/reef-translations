@@ -1,5 +1,13 @@
 {
 	"$schema": "https://inlang.com/schema/inlang-message-format",
+	"meta_homepage_title": "Reef · Nintendo Switch RPC for Discord",
+	"homepage_heading": "Show your Switch games on Discord",
+	"homepage_intro": "Reef updates your Discord activity to show your Nintendo Switch presence, no computer needed.",
+	"homepage_signin": "Sign in to Reef",
+	"homepage_mkw_rpc_alt": "Discord Rich Presence showing 41 hours and 38 minutes of playtime in Mario Kart World on Nintendo Switch 2.",
+	"homepage_splat_rpc_alt": "Discord Rich Presence showing a Turf War match in Splatoon 3 on Nintendo Switch.",
+	"homepage_preview": "Reef showing friends’ play activity, game services and the Splatoon 3 album.",
+
 	"login_passkey_title": "Passkey",
 	"login_passkey_subtitle": "Sign in with biometrics",
 	"login_passkey_submit": "Sign in with a passkey",
