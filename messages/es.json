@@ -331,7 +331,6 @@
 	"settings_admin_signup_label": "Permitir nuevos registros",
 	"game_services_open_failed_title": "Error al abrir {name}",
 	"settings_data_subtitle": "Solicitudes que Reef ha realizado a Nintendo a tu nombre. Los datos se almacenan durante 30 días.",
-	"login_service_info_link": "aquí",
 	"coral_endpoint_v3_user_permissions_show_self": "Ver tus permisos",
 	"common_error_network": "No se ha podido conectar. Comprueba tu internet y vuelve a intentarlo.",
 	"unlink_discord_button": "Desvincular cuenta de Discord",

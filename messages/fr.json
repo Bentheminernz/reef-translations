@@ -131,7 +131,6 @@
 	"settings_data_no_logs_subheader": "Les requêtes envoyées à Nintendo par cette application s'afficheront ici.",
 	"login_nintendo_guide_p3": "Faites un clic droit (ou un appui long sur mobile) sur « Sélectionner cette personne », et choisissez l'option « Copier le lien ».",
 	"settings_data_no_logs_header": "Aucune requête pour le moment",
-	"login_service_info_link": "ici",
 	"common_last_seen": "Dernière connexion : {time}",
 	"common_error_auth_required": "Votre session a expiré. Veuillez vous reconnecter.",
 	"settings_discord_presence_mode_disabled": "Désactivé",
