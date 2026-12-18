@@ -433,7 +433,7 @@
 	"login_error_passkey_insecure": "Las llaves de acceso no estan disponibles en este buscador o conexión.",
 	"settings_account_delete_action": "Eliminar cuenta",
 	"meta_settings_title": "Configuración · Reef",
-	"login_service_provided": "Este servicio es proporcionado por nxapi y el nxapi-znca-api. Puedes encontrar más información sobre estos servicios",
+	"login_service_provided": "Este servicio es proporcionado por nxapi y Ben Lawrence. Puedes encontrar más información sobre estos servicios",
 	"settings_account_bot_avatar_alt": "Foto de perfil de {name}",
 	"settings_admin_discord_description": "Permitir a los usuarios registrarse con Discord",
 	"signup_failed_body": "No hemos podido añadir nuestro usuario del sistema a tu lista de amigos. Por favor, vuelve a intentarlo en un momento.",

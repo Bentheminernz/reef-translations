@@ -27,7 +27,7 @@
 	"login_system_bots_available": "When you link a Discord account, one of these users ({bots}) will be added to your friends list. This is our system user so your presence can be shown on.",
 	"login_system_bots_full": "All of our system users are full right now, so Discord linking is unavailable.",
 	"login_account_created": "Your account is created automatically the first time you sign in. By signing up, you agree to our",
-	"login_service_provided": "This service is provided by nxapi and the nxapi-znca-api. Information regarding these services is provided",
+	"login_service_provided": "This service is provided by nxapi and Ben Lawrence. Information regarding these services is provided",
 	"login_service_info_link": "here",
 	"login_support": "Need support?",
 	"login_join_discord": "Join the Discord!",
