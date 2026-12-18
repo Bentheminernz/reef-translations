@@ -334,5 +334,8 @@
 	"coral_endpoint_v5_push_notification_settings_list": "Accéder aux paramètres de notification",
 	"coral_endpoint_v4_user_play_log_show": "Accéder à l'activité de jeu",
 	"friend_modal_favourite_add": "Ajouter {name} aux favoris",
-	"settings_discord_presence_online_heading": "En ligne"
+	"settings_discord_presence_online_heading": "En ligne",
+	"signup_status_offline": "Hors ligne · dernière connexion {time}",
+	"signup_status_online_game": "En ligne · {game}",
+	"time_just_now": "à l’instant"
 }
