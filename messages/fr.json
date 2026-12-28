@@ -349,7 +349,7 @@
 	"settings_discord_splatnet_subheading": "Une variante du partage d’activités. Améliorée par le service SplatNet 3, elle permet d’afficher, dans la carte d’activité, les détails d’une partie active de Splatoon 3.",
 	"settings_passkey_added_device_only": "Ajouté le {date} · Cet appareil uniquement",
 	"settings_passkey_empty_title": "Aucune clé d’accès inscrite",
-	"settings_discord_zelda_notes_subheading": "Une variante du partage d’activités. Améliorée par le service Zelda Notes, elle permet d’afficher, dans la carte d’activité, votre lieu en jeu lors d’une aventure dans l’univers de Breath of the Wild ou de Tears of the Kingdom. Cette fonctionnalité est exclusive aux versions « Nintendo Switch 2 Edition » de ces jeux.",
+	"settings_discord_zelda_notes_subheading": "Une variante du partage d’activités. Améliorée par le service Zelda Notes, elle permet d’afficher, dans la carte d’activité, votre lieu en jeu lors d’une aventure dans Ocarina of Time ou dans les versions « Nintendo Switch 2 Edition » de Breath of the Wild et Tears of the Kingdom.",
 	"coral_endpoint_v3_user_permissions_show_self": "Afficher vos permissions",
 	"settings_discord_platform_embedded": "Console générique",
 	"friends_load_failed": "Le chargement de la liste d'amis a échoué.",
@@ -399,13 +399,8 @@
 	"settings_sync_reauth_required": "L’association du compte Discord est nécessaire pour reprendre le partage d’activités.",
 	"signup_friend_count": [
 		{
-			"declarations": [
-				"input count",
-				"local countPlural = count: plural"
-			],
-			"selectors": [
-				"countPlural"
-			],
+			"declarations": ["input count", "local countPlural = count: plural"],
+			"selectors": ["countPlural"],
 			"match": {
 				"countPlural=one": "{count} sur 300 amis · trié par la dernière connexion",
 				"countPlural=*": "{count} sur 300 amis · triés par la dernière connexion"
@@ -454,13 +449,8 @@
 	"signup_unfriend": "Retirer de la liste d’amis",
 	"settings_passkey_registered_count": [
 		{
-			"declarations": [
-				"input count",
-				"local countPlural = count: plural"
-			],
-			"selectors": [
-				"countPlural"
-			],
+			"declarations": ["input count", "local countPlural = count: plural"],
+			"selectors": ["countPlural"],
 			"match": {
 				"countPlural=one": "{count} clé d’accès",
 				"countPlural=other": "{count} clés d’accès"

@@ -146,6 +146,9 @@
 	"time_played_for": "Ha jugado {duration}",
 	"coral_endpoint_v3_user_block_create": "Bloquear usuario",
 	"settings_discord_splatnet_heading": "Actividad mejorada de SplatNet 3",
+	"settings_discord_zelda_notes_heading": "Actividad mejorada de Zelda Notes",
+	"settings_discord_zelda_notes_subheading": "Utiliza tu Cuenta Nintendo para compartir tu ubicación en el juego en Discord mientras juegas a Ocarina of Time o a la Edición Nintendo Switch 2 de Breath of the Wild y Tears of the Kingdom.",
+	"settings_discord_zelda_notes_disclaimer": "Nota: Esta función es {#bold}experimental{/bold}. {#bold}No{/bold} la utilices si tienes Zelda Notes desactivado. Usarla {#italic}puede{/italic} conllevar un riesgo de restricciones en tu cuenta Nintendo; Reef no puede garantizar la seguridad de esta función. Además, no podrás usar la función de navegación de Zelda Notes mientras esté activa.",
 	"settings_sync_discord_not_linked": "No hay ninguna cuenta de Discord vinculada.",
 	"add_friend_discord_username_placeholder": "Wumpus",
 	"friend_modal_favourite_remove": "Eliminar a {name} de favoritos",
@@ -364,13 +367,8 @@
 	"add_friend_badge_you": "Tú",
 	"settings_passkey_registered_count": [
 		{
-			"declarations": [
-				"input count",
-				"local countPlural = count: plural"
-			],
-			"selectors": [
-				"countPlural"
-			],
+			"declarations": ["input count", "local countPlural = count: plural"],
+			"selectors": ["countPlural"],
 			"match": {
 				"countPlural=one": "{count} Llave de Acceso",
 				"countPlural=*": "{count} Llaves de Acceso "

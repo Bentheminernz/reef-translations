@@ -123,7 +123,7 @@
 	"settings_discord_platform_meta_quest": "Meta Quest",
 	"settings_discord_splatnet_heading": "SplatNet 3 Enhanced Rich Presence",
 	"settings_discord_zelda_notes_heading": "Zelda Notes Enhanced Rich Presence",
-	"settings_discord_zelda_notes_subheading": "Use your Nintendo Account to share your in-game location on Discord while playing the Nintendo Switch 2 Edition of Breath of the Wild or Tears of Kingdom.",
+	"settings_discord_zelda_notes_subheading": "Use your Nintendo Account to share your in-game location on Discord while playing Ocarina of Time or the Nintendo Switch 2 Edition of Breath of the Wild and Tears of Kingdom.",
 	"settings_discord_zelda_notes_disclaimer": "Note: This is {#bold}experimental{/bold}, {#bold}do not{/bold} use this feature if you have Zelda Notes disabled. Using this feature {#italic}may{/italic} carry a risk of account restrictions, Reef cannot guarantee the safety of this feature. You'll also be unable to use the Navigation feature in Zelda Notes while this is active.",
 	"settings_discord_splatnet_subheading": "Use SplatNet 3 to retrieve match status while playing Splatoon 3.",
 	"settings_discord_playtime_heading": "Display game playtime",
