@@ -379,7 +379,7 @@
 	"settings_discord_rpc_subheading": "Propulsé par la fonctionnalité « RPC » de Discord, votre profil Discord affiche une carte d’activité du jeu ou du logiciel actif de votre console. L’option « Toutes les activités » permet d’afficher votre console dans une carte d’activité même si un jeu ou un logiciel n’a pas été ouvert.",
 	"settings_sync_no_system_bot": "Aucun utilisateur système n’a été assigné à votre compte.",
 	"settings_privacy_requests_subheading": "Permet aux autres utilisateurs de vous envoyer des demandes d’ami. Attention : la désactivation de cette fonctionnalité empêche le partage d’activités si l’utilisateur système n’a pas encore été ajouté en tant qu’ami.",
-	"signup_status_invalid_url": "L’URL d’autorisation renvoyé par Discord est invalide.",
+	"signup_status_invalid_url": "L’URL d’autorisation renvoyée par Discord est invalide.",
 	"settings_discord_unlinked_heading": "Aucun compte Discord associé",
 	"settings_sync_discord_not_linked": "Aucun compte Discord associé",
 	"settings_privacy_discord_search_heading": "Rendre consultable l’identifiant Discord",
