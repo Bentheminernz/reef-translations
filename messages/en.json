@@ -6,7 +6,7 @@
 	"homepage_signin": "Sign in to Reef",
 	"homepage_mkw_rpc_alt": "Discord Rich Presence showing 41 hours and 38 minutes of playtime in Mario Kart World on Nintendo Switch 2.",
 	"homepage_splat_rpc_alt": "Discord Rich Presence showing a Turf War match in Splatoon 3 on Nintendo Switch.",
-	"homepage_preview": "Reef showing friends’ play activity, game services and the Splatoon 3 album.",
+	"homepage_preview": "Reef showing friends' play activity, game services and the Splatoon 3 album.",
 
 	"login_passkey_title": "Passkey",
 	"login_passkey_subtitle": "Sign in with biometrics",
@@ -48,7 +48,7 @@
 	"faq_tokens_p1": "Your sign-in details, the Nintendo session token and Switch Online access tokens Reef uses to fetch your presence and friends, plus the webview cookies for game services, are all encrypted before they are saved, those values only ever live in the database as ciphertext.",
 	"faq_tokens_p2": "Encryption keys are kept confidential, are never logged, and are not stored in the database or its backups, so a stolen database copy is useless on its own. Stored data is also tamper-evident: if any of it is altered or forged, Reef refuses to decrypt it.",
 	"faq_tokens_p3": "Tokens are only decrypted for a split second, in memory, when Reef needs to talk to Nintendo on your behalf. Nothing is ever written back in plaintext, and the app has no admin view, API or export that can display your tokens.",
-	"faq_tokens_p4": "Your Nintendo Account ID is stored in the clear, but that is a public identifier, not a secret. Tokens are only ever sent to Nintendo’s servers (and to nxapi-znca-api, the service that decrypts and re-encrypts Nintendo Switch App requests, see the link above). Deleting your account (Settings -> Delete account) removes all of it.",
+	"faq_tokens_p4": "Your Nintendo Account ID is stored in the clear, but that is a public identifier, not a secret. Tokens are only ever sent to Nintendo's servers (and to nxapi-znca-api, the service that decrypts and re-encrypts Nintendo Switch App requests, see the link above). Deleting your account (Settings -> Delete account) removes all of it.",
 
 	"faq_ban_title": "Will I get banned?",
 	"faq_ban_p1": "Most likely not. Nobody has been banned yet for legitimately using third-party clients (including nxapi).",
